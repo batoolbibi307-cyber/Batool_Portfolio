@@ -13,7 +13,7 @@ body.is-multipage #header {
     visibility: visible;
 }
 
-body.is-multipage #header > * {
+body.is-multipage:not(.is-preload) #header > * {
     opacity: 1;
     visibility: visible;
 }
@@ -36,7 +36,7 @@ body.is-multipage #header .content {
     text-align: center;
 }
 
-body.is-multipage #header .content .inner {
+body.is-multipage:not(.is-preload) #header .content .inner {
     display: block;
     max-height: none;
     padding: 3rem 2rem;
@@ -173,7 +173,7 @@ body.is-multipage #footer {
 }
 
 @media screen and (max-width: 736px) {
-    body.is-multipage #header .content .inner {
+    body.is-multipage:not(.is-preload) #header .content .inner {
         padding: 2.5rem 1rem;
     }
 
