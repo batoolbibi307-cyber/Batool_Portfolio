@@ -1,45 +1,46 @@
-/* Multi-page layout that preserves the original Dimension template. */
-body.is-multipage #main {
+/* Standalone editable pages: preserve the complete original Dimension header. */
+body.is-multipage #header {
     display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
     width: 100%;
-}
-
-body.is-multipage #main article.page-card {
-    display: block !important;
     opacity: 1 !important;
-    transform: none !important;
-    max-width: 100%;
+    visibility: visible !important;
+    filter: none !important;
 }
-
-body.is-multipage #main article.page-card .close {
-    display: none !important;
-}
-
-/* The home logo is an anchor; make it a real block-sized logo again. */
+body.is-multipage #header > * { opacity: 1 !important; visibility: visible !important; }
+body.is-multipage #header > :first-child { margin-top: 0 !important; }
 body.is-multipage #header a.logo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-bottom: 0;
+    display: flex !important; flex: 0 0 5.5rem; align-items: center; justify-content: center;
+    width: 5.5rem; height: 5.5rem; line-height: 5.5rem;
+    border: 1px solid #ffffff; border-radius: 50%; border-bottom: 1px solid #ffffff;
 }
-
-/* Keep the original name and subtitle visible on the standalone pages. */
+body.is-multipage #header .content {
+    display: block !important; width: 48rem; max-width: 100%;
+    border-top: 1px solid #ffffff; border-bottom: 1px solid #ffffff; text-align: center;
+}
 body.is-multipage #header .content .inner {
-    max-height: none;
-    opacity: 1;
+    display: block !important; max-height: none !important; padding: 3rem 2rem !important;
+    overflow: visible !important; opacity: 1 !important;
 }
-
+body.is-multipage #header .content h1,
+body.is-multipage #header .content p { opacity: 1 !important; visibility: visible !important; }
 body.is-multipage #header nav ul li a[aria-current="page"] {
-    background-color: rgba(255, 255, 255, 0.16);
-    box-shadow: inset 0 -2px 0 #ffffff;
+    background-color: rgba(255, 255, 255, 0.16); box-shadow: inset 0 -2px 0 #ffffff;
 }
-
+body.is-multipage #main { display: flex !important; width: 100%; }
+body.is-multipage #main article.page-card {
+    display: block !important; opacity: 1 !important; transform: none !important; max-width: 100%;
+}
+body.is-multipage #main article.page-card .close { display: none !important; }
 body.is-multipage #main article.page-card .page-back {
-    margin: 2rem 0 0;
-    padding-top: 1rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.3);
 }
-
-body.is-multipage #footer {
-    margin-top: 1rem;
+body.is-multipage #footer { margin-top: 1rem; }
+@media screen and (max-width: 736px) {
+    body.is-multipage #header .content .inner { padding: 2.5rem 1rem !important; }
+}
+@media screen and (max-width: 480px) {
+    body.is-multipage #header a.logo { flex-basis: 4.75rem; width: 4.75rem; height: 4.75rem; }
+    body.is-multipage #header .content .inner { padding: 2.5rem 0 !important; }
 }
