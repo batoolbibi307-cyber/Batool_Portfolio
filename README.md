@@ -1,11 +1,8 @@
 # Batool Bibi Portfolio
 
-The original portfolio ZIP is retained in this repository as a backup. The editable website files are published directly from the `gh-pages` branch using GitHub Pages.
+This repository contains the editable multi-page portfolio website. The original ZIP is retained as a backup.
 
-## Edit the website page by page
-
-Switch the GitHub branch selector from `main` to `gh-pages` to see and edit:
-
+## Individual pages
 - `index.html` — Home
 - `about.html` — About Me
 - `education.html` — Education
@@ -14,6 +11,9 @@ Switch the GitHub branch selector from `main` to `gh-pages` to see and edit:
 - `contact.html` — Contact Information
 - `workshops.html` — Workshops and Learning Sessions
 
-Open any HTML file and use GitHub's pencil icon to edit that page independently. Shared styles are in `assets/css/`; images are in `images/`.
+## Editing
+Open any HTML file and use GitHub's pencil icon to edit that page independently. Shared styles are in `assets/css/`, scripts and source styles are in `assets/`, images are in `images/`, and fonts are in `assets/webfonts/`.
 
-GitHub Pages serves the `gh-pages` branch directly. Edits committed to that branch are published by GitHub; no Vercel deployment or ZIP rebuild workflow is used.
+The editable files are now also present on the `main` branch so they are visible from the repository's default page. GitHub Pages is currently configured to publish from `gh-pages`; edits intended for the live website should be made on that branch as well.
+
+The original `Batool_Bibi_Portfolio_Fixed.zip` is kept as a backup.
