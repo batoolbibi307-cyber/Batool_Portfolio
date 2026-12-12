@@ -1,0 +1,74 @@
+/* Portfolio navigation and small content refinements. */
+#header nav ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+#header nav ul li {
+    border-left: solid 1px #ffffff;
+}
+
+#header nav ul li:nth-child(3n + 1) {
+    border-left: 0;
+}
+
+#header nav ul li:nth-child(n + 4) {
+    border-top: solid 1px #ffffff;
+}
+
+#header nav ul li a {
+    min-width: 0;
+    padding-left: 0.65rem;
+    padding-right: 0.65rem;
+    text-align: center;
+    letter-spacing: 0.12rem;
+    white-space: nowrap;
+}
+
+#main article h3 {
+    margin-top: 1.1rem;
+    margin-bottom: 0.45rem;
+}
+
+#main article p,
+#main article li {
+    line-height: 1.7;
+}
+
+#main article .contact-note {
+    opacity: 0.8;
+    font-style: italic;
+}
+
+@media screen and (max-width: 736px) {
+    #header nav ul li a {
+        font-size: 0.68rem;
+        letter-spacing: 0.08rem;
+        padding-left: 0.35rem;
+        padding-right: 0.35rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #header nav ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #header nav ul li,
+    #header nav ul li:nth-child(3n + 1) {
+        border-left: 0;
+    }
+
+    #header nav ul li:nth-child(n + 2) {
+        border-top: solid 1px #ffffff;
+    }
+
+    #header nav ul li a {
+        font-size: 0.8rem;
+        letter-spacing: 0.2rem;
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+        text-align: center;
+    }
+}
