@@ -1,15 +1,19 @@
-# Batool Bibi — Portfolio
+# Batool Bibi Portfolio
 
-Static portfolio website for Batool Bibi.
+This repository stores the original portfolio ZIP and the GitHub Pages publishing workflow.
 
-## Deployment
+## Edit the website page by page
 
-The source archive `Batool_Bibi_Portfolio_Fixed.zip` is automatically extracted and published to the `gh-pages` branch by `.github/workflows/deploy.yml` whenever the archive or workflow changes on `main`.
+The live, extracted website files are on the **gh-pages** branch. Switch the branch selector from `main` to `gh-pages` to see and edit:
 
-## Enable the live GitHub Pages URL (one-time setting)
+- `index.html` — Home
+- `about.html` — About Me
+- `education.html` — Education
+- `skills.html` — Skills and Interests
+- `achievements.html` — Projects or Achievements
+- `contact.html` — Contact Information
+- `workshops.html` — Workshops and Learning Sessions
 
-In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select **gh-pages** and **/(root)**, then save.
+Open any HTML file and use GitHub's pencil icon to edit that page independently. Shared styles are in `assets/css/`; images are in `images/`.
 
-The site URL will be:
-
-https://batoolbibi307-cyber.github.io/Batool_Portfolio/
+The site is hosted by GitHub Pages from the `gh-pages` branch. No Vercel deployment is used.
