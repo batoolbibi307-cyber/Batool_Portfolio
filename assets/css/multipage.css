@@ -1,0 +1,51 @@
+/* Multi-page portfolio layout. Each section lives in its own editable HTML file. */
+body.is-multipage #wrapper {
+    justify-content: flex-start;
+    gap: 2rem;
+}
+
+body.is-multipage #main {
+    display: flex !important;
+    width: 100%;
+}
+
+body.is-multipage #main article.page-card {
+    display: block !important;
+    opacity: 1 !important;
+    transform: none !important;
+    width: 48rem;
+    max-width: 100%;
+    margin: 0;
+    padding: 3.5rem 2.5rem 2rem;
+}
+
+body.is-multipage #main article.page-card .close {
+    display: none !important;
+}
+
+body.is-multipage #header nav ul li a[aria-current="page"] {
+    background-color: rgba(255, 255, 255, 0.16);
+    box-shadow: inset 0 -2px 0 #ffffff;
+}
+
+body.is-multipage #main article.page-card .page-back {
+    margin: 2rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+body.is-multipage #footer {
+    margin-top: 1rem;
+}
+
+@media screen and (max-width: 980px) {
+    body.is-multipage #main article.page-card {
+        padding: 3rem 2rem 1.5rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body.is-multipage #main article.page-card {
+        padding: 2.75rem 1.25rem 1.25rem;
+    }
+}
