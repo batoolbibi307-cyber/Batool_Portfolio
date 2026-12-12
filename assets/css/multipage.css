@@ -1,9 +1,4 @@
-/* Multi-page portfolio layout. Each section lives in its own editable HTML file. */
-body.is-multipage #wrapper {
-    justify-content: flex-start;
-    gap: 2rem;
-}
-
+/* Multi-page layout that keeps the original Dimension template proportions. */
 body.is-multipage #main {
     display: flex !important;
     width: 100%;
@@ -13,10 +8,7 @@ body.is-multipage #main article.page-card {
     display: block !important;
     opacity: 1 !important;
     transform: none !important;
-    width: 48rem;
     max-width: 100%;
-    margin: 0;
-    padding: 3.5rem 2.5rem 2rem;
 }
 
 body.is-multipage #main article.page-card .close {
@@ -36,16 +28,4 @@ body.is-multipage #main article.page-card .page-back {
 
 body.is-multipage #footer {
     margin-top: 1rem;
-}
-
-@media screen and (max-width: 980px) {
-    body.is-multipage #main article.page-card {
-        padding: 3rem 2rem 1.5rem;
-    }
-}
-
-@media screen and (max-width: 480px) {
-    body.is-multipage #main article.page-card {
-        padding: 2.75rem 1.25rem 1.25rem;
-    }
 }
