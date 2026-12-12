@@ -1,4 +1,4 @@
-/* Multi-page layout that keeps the original Dimension template proportions. */
+/* Multi-page layout that preserves the original Dimension template. */
 body.is-multipage #main {
     display: flex !important;
     width: 100%;
@@ -13,6 +13,20 @@ body.is-multipage #main article.page-card {
 
 body.is-multipage #main article.page-card .close {
     display: none !important;
+}
+
+/* The home logo is an anchor; make it a real block-sized logo again. */
+body.is-multipage #header a.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 0;
+}
+
+/* Keep the original name and subtitle visible on the standalone pages. */
+body.is-multipage #header .content .inner {
+    max-height: none;
+    opacity: 1;
 }
 
 body.is-multipage #header nav ul li a[aria-current="page"] {
